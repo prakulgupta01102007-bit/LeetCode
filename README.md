@@ -105,14 +105,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
+## Union-Find
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
+## Graph Theory
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
