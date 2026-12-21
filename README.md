@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0198-house-robber) |
 | [0217-contains-duplicate](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0268-missing-number) |
+| [0303-range-sum-query-immutable](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0643-maximum-average-subarray-i](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [1539-kth-missing-positive-number](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/1539-kth-missing-positive-number) |
 | [1672-richest-customer-wealth](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/1672-richest-customer-wealth) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0155-min-stack) |
+| [0303-range-sum-query-immutable](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0933-number-of-recent-calls](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0933-number-of-recent-calls) |
 ## Math
 |  |
@@ -129,4 +131,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1971-find-if-path-exists-in-graph](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
+## Prefix Sum
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
