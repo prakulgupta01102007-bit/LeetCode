@@ -76,10 +76,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0268-missing-number) |
 | [3783-mirror-distance-of-an-integer](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/3783-mirror-distance-of-an-integer) |
+| [3894-traffic-signal-color](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0258-add-digits) |
+| [3894-traffic-signal-color](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -150,4 +152,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [3894-traffic-signal-color](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
