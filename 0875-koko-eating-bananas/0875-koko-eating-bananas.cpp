@@ -1,6 +1,6 @@
 class Solution {
 public:
-     bool isPoss(vector<int> piles,int h,long long mid) {
+     bool isPoss(const vector<int>& piles,int h,long long mid) {
         long long s=0;
           for(int x:piles)  {
           s = s + 1+ (x-1)/mid;
