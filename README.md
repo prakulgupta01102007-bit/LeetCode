@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0070-climbing-stairs) |
 | [0172-factorial-trailing-zeroes](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0172-factorial-trailing-zeroes) |
 | [0258-add-digits](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0268-missing-number) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0198-house-robber](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0198-house-robber) |
 ## Tree
@@ -158,4 +160,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0076-minimum-window-substring) |
 | [3894-traffic-signal-color](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/3894-traffic-signal-color) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
