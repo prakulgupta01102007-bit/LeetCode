@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0724-find-pivot-index) |
 | [0875-koko-eating-bananas](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0904-fruit-into-baskets) |
+| [1046-last-stone-weight](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/1046-last-stone-weight) |
 | [1539-kth-missing-positive-number](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/1539-kth-missing-positive-number) |
 | [1672-richest-customer-wealth](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
@@ -178,4 +179,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/0703-kth-largest-element-in-a-stream) |
+| [1046-last-stone-weight](https://github.com/prakulgupta01102007-bit/LeetCode/tree/master/1046-last-stone-weight) |
 <!---LeetCode Topics End-->
